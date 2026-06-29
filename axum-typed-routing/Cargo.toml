@@ -27,4 +27,5 @@ serde.workspace = true
 schemars.workspace = true
 
 [features]
+default = ["aide"]
 aide = ["dep:aide"]
